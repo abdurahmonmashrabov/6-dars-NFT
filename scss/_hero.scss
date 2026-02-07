@@ -1,0 +1,95 @@
+.hero{
+  @include display ($items:center,$space:space-between,$direction:start,$gap:30px);
+  padding: 80px 0;
+}
+.hero__content{
+  max-width: 510px;
+  margin-left: 30px;
+}
+.hero__title{
+  @include text($fw:600,$fs:67px,$lh:110%,$cl:$white,$mb:20px);
+}
+.hero__subtitle{
+  @include text($fw:400,$fs:22px,$lh:160%,$cl:$white,$mb:30px);
+}
+.hero__button{
+  @include display ($items:center,$space:center,$direction:start,$gap:15px);
+  width: 224px;
+  height: 60px;
+  @include text($fw:600,$fs:16px,$lh:140%,$cl:$white,$mb:0px);
+  border: none;
+  background-color: $violet;
+  border-radius: 20px;
+  &:hover{
+    background-color: transparent;
+    color: $violet;
+    border: 2px solid $violet;
+  }
+  margin-bottom: 30px;
+}
+
+.hero__list{
+  @include display ($items:start,$space:start,$direction:start,$gap:30px);
+}
+.hero__item{
+  &>h3{
+    @include text($fw:700,$fs:28px,$lh:140%,$cl:$white,$mb:0px);
+    font-family:"Space Mono",monospace ;
+  }
+  &>p{
+    @include text($fw:400,$fs:23px,$lh:160%,$cl:$white,$mb:0px);
+  }
+}
+.hero__card{
+  &>img{
+    max-width: 510px;
+  }
+  max-width: 510px;
+  margin-right: 30px;
+  border-radius:20px;
+  background-color: $dark-black;
+}
+.header__card-content{
+  padding: 22px 20px;
+  &>h3{
+    @include text($fw:600,$fs:22px,$lh:140%,$cl:$white,$mb:10px);
+  }
+}
+.hero__card-user{
+  @include display ($items:center,$space:start,$direction:start,$gap:12px);
+  &>p{
+    @include text($fw:400,$fs:16px,$lh:140%,$cl:$white,$mb:10px);
+  }
+}
+@media (max-width: 1026px) {
+  .hero__title{
+    @include text($fw:600,$fs:38px,$lh:120%,$cl:$white,$mb:20px);
+  }
+  .hero__subtitle{
+    @include text($fw:400,$fs:16px,$lh:140%,$cl:$white,$mb:30px);
+  }
+  .hero__item{
+    &>h3{
+      @include text($fw:700,$fs:22px,$lh:160%,$cl:$white,$mb:0px);
+      font-family:"Space Mono",monospace ;
+    }
+    &>p{
+      @include text($fw:400,$fs:16px,$lh:140%,$cl:$white,$mb:0px);
+    }
+  }
+}
+@media (max-width: 818px) {
+  .hero{
+    @include display ($items:center,$space:space-between,$direction:column,$gap:30px);
+    padding: 80px 0;
+  }
+  .hero__button{
+    width: 100%;
+  }
+  .hero__list{
+    @include display ($items:start,$space:center,$direction:start,$gap:30px);
+  }
+  .hero__card{
+    margin: 0 auto;
+  }
+}
